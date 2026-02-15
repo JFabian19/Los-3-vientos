@@ -1,0 +1,27 @@
+export interface MenuItem {
+  nombre: string;
+  precio: number | null;
+  descripcion?: string;
+}
+
+export interface SubCategory {
+  nombre: string;
+  items: MenuItem[];
+}
+
+export interface MenuCategory {
+  categoria: string;
+  nota?: string;
+  items?: MenuItem[];
+  subcategorias?: SubCategory[];
+}
+
+export interface RestaurantInfo {
+  nombre: string;
+  tipo: string;
+}
+
+export interface MenuData {
+  informacion_negocio: RestaurantInfo;
+  menu: MenuCategory[];
+}
