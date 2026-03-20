@@ -33,10 +33,20 @@ const MenuSection: React.FC<MenuSectionProps> = ({ category, index }) => {
         </h2>
       </div>
 
-      {/* Placeholder Image */}
-      <div className="w-full aspect-[3/2] bg-gray-200 mb-4 rounded-xl flex items-center justify-center border-2 border-dashed border-gray-400">
-        <span className="text-gray-500 font-bold uppercase text-sm">aca va imagen ilustrativa</span>
-      </div>
+      {/* Category Header Image */}
+      {category.imagen ? (
+        <div className="w-full aspect-[16/9] mb-4 rounded-2xl overflow-hidden shadow-xl border-2 border-brand-orange/20 transform hover:scale-[1.01] transition-transform duration-500">
+          <img 
+            src={category.imagen} 
+            alt={category.categoria} 
+            className="w-full h-full object-cover"
+          />
+        </div>
+      ) : (
+        <div className="w-full aspect-[3/2] bg-gray-200 mb-4 rounded-xl flex items-center justify-center border-2 border-dashed border-gray-400">
+          <span className="text-gray-500 font-bold uppercase text-sm">aca va {category.categoria}</span>
+        </div>
+      )}
 
       <div className="bg-white/80 backdrop-blur-sm rounded-xl shadow-sm p-5 border border-brand-brown/5">
         {category.nota && (

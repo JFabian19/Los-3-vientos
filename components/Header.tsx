@@ -1,5 +1,6 @@
 import React from 'react';
 import { RestaurantInfo } from '../types';
+import { MapPin } from 'lucide-react';
 
 interface HeaderProps {
   info: RestaurantInfo;
@@ -37,7 +38,10 @@ const Header: React.FC<HeaderProps> = ({ info }) => {
   return (
     <header className="relative pt-8 pb-6 px-4 text-center">
       {/* Top Right Delivery Button */}
-      <button
+      <a
+        href="https://wa.me/51926112426"
+        target="_blank"
+        rel="noopener noreferrer"
         className="absolute top-4 right-4 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-2 px-3 sm:px-4 rounded-full shadow-lg flex items-center gap-2 transform transition-transform active:scale-95 z-20"
         aria-label="Delivery"
       >
@@ -45,19 +49,19 @@ const Header: React.FC<HeaderProps> = ({ info }) => {
           <WhatsAppLogo />
         </div>
         <span className="text-sm sm:text-base">Delivery</span>
-      </button>
+      </a>
 
       {/* Main Logo Image */}
       <div className="mb-6 flex justify-center">
         <img
-          src="/logo.png"
-          alt="Los Tres Vientos"
+          src="/selva_dorada_logo.png"
+          alt="Selva Dorada"
           className="w-48 sm:w-60 h-auto object-contain drop-shadow-xl"
         />
       </div>
 
       {/* Social Media Buttons */}
-      <div className="flex justify-center gap-4 mb-8">
+      <div className="flex justify-center gap-4 mb-6">
         <a href="#" className="bg-[#1877F2] text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center">
           <FacebookLogo />
         </a>
@@ -66,6 +70,17 @@ const Header: React.FC<HeaderProps> = ({ info }) => {
         </a>
         <a href="#" className="bg-black text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center">
           <TikTokLogo />
+        </a>
+      </div>
+
+      {/* Location Button */}
+      <div className="flex justify-center mb-4">
+        <a 
+          href="#" 
+          className="bg-brand-orange hover:bg-orange-600 text-white font-title text-xl tracking-wider py-3 px-8 rounded-xl shadow-xl flex items-center gap-3 transform transition-all hover:scale-105 active:scale-95 border-2 border-white/20"
+        >
+          <MapPin size={24} />
+          <span>Encuéntranos aquí</span>
         </a>
       </div>
 

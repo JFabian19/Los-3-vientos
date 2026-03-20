@@ -13,10 +13,17 @@ const Footer: React.FC = () => {
         
         <div className="w-full h-px bg-brand-cream/20 my-6"></div>
         
-        <div className="flex items-center justify-center gap-2 text-xs opacity-60 font-body">
-            <span>Hecho con</span>
-            <Heart size={12} fill="#F47920" stroke="none" />
-            <span>para Los Tres Vientos</span>
+        <div className="flex flex-col items-center justify-center gap-2 text-xs font-body">
+            <a 
+                href="https://tymasolutions.lat" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="mt-4 font-body text-xs tracking-tight"
+            >
+                <span className="text-white/80">Hecho por </span>
+                <span className="text-sky-400 font-bold">Tyma</span>
+                <span className="text-white font-bold">Solutions</span>
+            </a>
         </div>
     </footer>
   );

@@ -11,6 +11,7 @@ export interface SubCategory {
 
 export interface MenuCategory {
   categoria: string;
+  imagen?: string;
   nota?: string;
   items?: MenuItem[];
   subcategorias?: SubCategory[];

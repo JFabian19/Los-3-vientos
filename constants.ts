@@ -2,132 +2,149 @@ import { MenuData } from './types';
 
 export const MENU_DATA: MenuData = {
   "informacion_negocio": {
-    "nombre": "Los Tres Vientos",
+    "nombre": "Selva Dorada",
     "tipo": "Restaurante - Parrilla & Fusión Amazónica"
   },
   "menu": [
     {
-      "categoria": "Platos Típicos de la Región",
-      "nota": "Todos incluyen guarnición: Tacacho, yuca, arroz, ensalada y ají de cocona.",
+      "categoria": "Principales",
+      "imagen": "/tacacho_con_cecina.png",
       "items": [
-        { "nombre": "Gallina a la parrilla (canga)", "precio": 35.00 },
-        { "nombre": "Pollo a la parrilla (canga)", "precio": null },
-        { "nombre": "Pollo frito", "precio": 30.00 },
-        { "nombre": "Chicharrón de pollo", "precio": 30.00 },
-        { "nombre": "Paco frito", "precio": 28.00 },
-        { "nombre": "Chicharrón de paco", "precio": 30.00 },
-        { "nombre": "Paco a la parrilla", "precio": 30.00 },
-        { "nombre": "Bagre frito", "precio": 25.00 },
-        { "nombre": "Patarasca de bagre", "precio": 28.00 },
-        { "nombre": "Doncella frita", "precio": 35.00 },
-        { "nombre": "Chicharrón de doncella", "precio": 40.00 },
         { "nombre": "Tacacho con cecina", "precio": 30.00 },
-        { "nombre": "Calabresa con tacacho", "precio": 28.00 }
+        { "nombre": "Cecina con calabresa", "precio": 35.00 },
+        { "nombre": "Cecina a lo pobre", "precio": 45.00 },
+        { "nombre": "Jalea de doncella", "precio": 55.00 },
+        { "nombre": "Chicharrón de pollo", "precio": 30.00 },
+        { "nombre": "Calabresa", "precio": 25.00 },
+        { "nombre": "Paco frito con calabresa", "precio": 35.00 },
+        { "nombre": "Chicharrón de doncella", "precio": 35.00 },
+        { "nombre": "Pollo con calabresa", "precio": 35.00 },
+        { "nombre": "Jalea del mar", "precio": 50.00 },
+        { "nombre": "Chicharrón de tilapia", "precio": 30.00 },
+        { "nombre": "Chicharrón de pota", "precio": 30.00 },
+        { "nombre": "Chicharrón mixto", "precio": 35.00 }
+      ]
+    },
+    {
+      "categoria": "Tríos Regionales",
+      "items": [
+        { "nombre": "Trío del Monte", "descripcion": "Pollo canga + calabresa + cecina", "precio": 55.00 },
+        { "nombre": "Selva Viva", "descripcion": "Juane + cecina + calabresa", "precio": 50.00 },
+        { "nombre": "Río de Sabores", "descripcion": "Juane + pollo + calabresa", "precio": 55.00 },
+        { "nombre": "Selva Brava", "descripcion": "Chaufa + ceviche + chicharrón", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Parrillas",
+      "imagen": "/pollo_canga.png",
+      "items": [
+        { "nombre": "Pollo canga", "precio": 30.00 },
+        { "nombre": "Gallina canga", "precio": 40.00 },
+        { "nombre": "Paco a la parrilla", "precio": 30.00 },
+        { "nombre": "Bagre a la parrilla", "precio": 30.00 },
+        { "nombre": "Boquichico", "precio": null },
+        { "nombre": "Palometa", "precio": null },
+        { "nombre": "Corvina", "precio": null }
+      ]
+    },
+    {
+      "categoria": "Chaufas",
+      "items": [
+        { "nombre": "Chaufa de Pollo", "precio": 25.00 },
+        { "nombre": "Chaufa de Cecina", "precio": 35.00 },
+        { "nombre": "Chaufa de Calabresa", "precio": 25.00 },
+        { "nombre": "Chaufa Regional", "precio": 35.00 },
+        { "nombre": "Chaufa de Carne", "precio": 30.00 },
+        { "nombre": "Chaufa de Chancho", "precio": 30.00 }
+      ]
+    },
+    {
+      "categoria": "Fritos",
+      "items": [
+        { "nombre": "Paco frito", "precio": 30.00 },
+        { "nombre": "Bagre frito", "precio": 30.00 },
+        { "nombre": "Pollo frito", "precio": 30.00 },
+        { "nombre": "Doncella frita", "precio": 35.00 },
+        { "nombre": "Gallina frita", "precio": 40.00 }
+      ]
+    },
+    {
+      "categoria": "Patarashcas",
+      "items": [
+        { "nombre": "Patarashca de Paco", "precio": 30.00 },
+        { "nombre": "Patarashca de Doncella", "precio": 35.00 },
+        { "nombre": "Patarashca de Bagre", "precio": 30.00 }
+      ]
+    },
+    {
+      "categoria": "Juanes",
+      "items": [
+        { "nombre": "El Guerrero del Monte", "descripcion": "Juane + brochetas", "precio": 50.00 },
+        { "nombre": "Tradición Ancestral (Juane de gallina)", "precio": 25.00 },
+        { "nombre": "Charapa Real", "descripcion": "Juane de gallina + cecina", "precio": 40.00 },
+        { "nombre": "Fuego del Bosque", "descripcion": "Juane de gallina + calabresa", "precio": 30.00 },
+        { "nombre": "Raíces del Paraíso", "descripcion": "Juane + cecina + calabresa", "precio": null }
       ]
     },
     {
       "categoria": "Concentrados Amazónicos",
       "items": [
+        { "nombre": "Chilcano de paco", "precio": 25.00 },
+        { "nombre": "Chilcano de doncella", "precio": 30.00 },
+        { "nombre": "Chilcano de bagre", "precio": 30.00 },
         { "nombre": "Sudado de paco", "precio": 30.00 },
         { "nombre": "Sudado de doncella", "precio": 35.00 },
-        { "nombre": "Sudado de bagre", "precio": 28.00 },
-        { "nombre": "Chilcano de paco", "precio": 25.00 },
-        { "nombre": "Chilcano de bagre", "precio": 25.00 },
-        { "nombre": "Chilcano de doncella", "precio": 30.00 }
+        { "nombre": "Sudado de bagre", "precio": 30.00 },
+        { "nombre": "Sudado del mar (filete)", "precio": 30.00 },
+        { "nombre": "Buchetón de doncella", "precio": 40.00 },
+        { "nombre": "Inchicapi de gallina", "precio": 40.00 }
       ]
     },
     {
-      "categoria": "Fusión Amazónica",
-      "items": [
-        { "nombre": "Chaufa amazónico", "precio": 30.00 },
-        { "nombre": "Chaufa selvático (cecina)", "precio": 25.00 },
-        { "nombre": "Chaufa con calabresa", "precio": 25.00 },
-        { "nombre": "Chaufa con pollo a la parrilla", "precio": 30.00 },
-        { "nombre": "Aeropuerto amazónico", "precio": 35.00 },
-        { "nombre": "Aeropuerto con pollo (canga)", "precio": 35.00 }
-      ]
-    },
-    {
-      "categoria": "Platos Criollos y Parrillas",
-      "items": [
-        { "nombre": "Lomo saltado (Lomo fino)", "precio": 35.00 },
-        { "nombre": "Lomo saltado tradicional", "precio": 25.00 },
-        { "nombre": "Saltado de pollo", "precio": 25.00 },
-        { "nombre": "Tallarín saltado", "precio": 25.00 },
-        { "nombre": "Bistec a lo pobre", "precio": 35.00 },
-        { "nombre": "Pechuga a la plancha", "precio": 25.00 },
-        { "nombre": "Chicharrón de pechuga", "precio": 25.00 },
-        { "nombre": "Milanesa de pollo", "precio": 30.00 },
-        { "nombre": "Churrasco a la parrilla", "precio": 30.00 },
-        { "nombre": "Chaufa con pollo", "precio": 20.00 },
-        { "nombre": "Chaufa con chancho", "precio": 20.00 },
-        { "nombre": "Chaufa con carne", "precio": 20.00 },
-        { "nombre": "Aeropuertos", "precio": 25.00 },
-        { "nombre": "Bife", "precio": 35.00 },
-        { "nombre": "Picaña", "precio": 35.00 },
-        { "nombre": "Chuleta", "precio": 30.00 }
-      ]
-    },
-    {
-      "categoria": "Platos Marinos",
+      "categoria": "Ceviches y Especialidades Marinas",
+      "imagen": "/ceviche_mixto.png",
       "subcategorias": [
         {
-          "nombre": "Entradas y Clásicos",
+          "nombre": "Clásicos y Entradas",
           "items": [
+            { "nombre": "Ceviche del río Doncella", "precio": 35.00 },
+            { "nombre": "Ceviche del mar clásico", "precio": 30.00 },
+            { "nombre": "Ceviche especial", "precio": 35.00 },
+            { "nombre": "Ceviche mixto", "precio": 40.00 },
             { "nombre": "Leche de tigre", "precio": 25.00 },
-            { "nombre": "Ceviche clásico", "precio": 25.00 },
-            { "nombre": "Ceviche mixto", "precio": 35.00 }
+            { "nombre": "Causa acevichada", "precio": 30.00 }
           ]
         },
         {
-          "nombre": "Dúos Marinos",
+          "nombre": "Dúos y Tríos",
           "items": [
-            { "nombre": "Dúo Marino", "descripcion": "Ceviche + Arroz con mariscos", "precio": 35.00 },
-            { "nombre": "Dúo Crocante", "descripcion": "Chicharrón + Ceviche", "precio": 35.00 },
-            { "nombre": "Dúo Clásico", "descripcion": "Chaufa de pescado + Ceviche", "precio": 35.00 },
-            { "nombre": "Dúo Mixto", "descripcion": "Ceviche mixto + Chicharrón mixto", "precio": 45.00 }
-          ]
-        },
-        {
-          "nombre": "Tríos Marinos",
-          "items": [
-            { "nombre": "Trío Marino", "descripcion": "Ceviche + Chicharrón + Arroz con mariscos", "precio": 45.00 },
-            { "nombre": "Trío Causita", "descripcion": "Ceviche + Causa + Chicharrón", "precio": 45.00 },
-            { "nombre": "Trío Clásico", "descripcion": "Chaufa de pescado + Ceviche + Chicharrón", "precio": 45.00 }
+            { "nombre": "Dúo del Mar", "descripcion": "Chicharrón + ceviche", "precio": 35.00 },
+            { "nombre": "Dúo Carretillero", "descripcion": "Chicharrón de pota + ceviche", "precio": null },
+            { "nombre": "Dúo Chinito", "descripcion": "Chaufa de mariscos + ceviche", "precio": null },
+            { "nombre": "Trío del Mar", "descripcion": "Ceviche + chicharrón + arroz con mariscos", "precio": 45.00 },
+            { "nombre": "Trío Causita", "descripcion": "Ceviche + chaufa de mariscos + causa + chicharrón pescado", "precio": 50.00 },
+            { "nombre": "Trío Lechero", "descripcion": "Ceviche + chicharrón de pescado + leche de tigre", "precio": 45.00 }
           ]
         },
         {
           "nombre": "Rondas y Especiales",
           "items": [
-            { "nombre": "Orgía Marina", "descripcion": "Ceviche mixto + Chicharrón mixto + Arroz con mariscos", "precio": 55.00 },
-            { "nombre": "Ronda Clásica", "descripcion": "Chaufa pescado, Ceviche, Chicharrón, Pota, Leche de tigre", "precio": 60.00 },
-            { "nombre": "Ronda Causita", "descripcion": "Ceviche, Causa, Chicharrón Pota, Chaufa de mariscos", "precio": 60.00 },
-            { "nombre": "Ronda Marina 4 Sabores", "descripcion": "Arroz con mariscos, Ceviche, Chicharrón pescado, Chaufa de pescado", "precio": 65.00 },
-            { "nombre": "Ronda Jalea", "descripcion": "Arroz con marisco, Jalea, Ceviche mixto, Causa", "precio": 75.00 }
-          ]
-        },
-        {
-          "nombre": "Platos a la Carta",
-          "items": [
-            { "nombre": "Arroz con marisco", "precio": null },
-            { "nombre": "Chaufa de marisco", "precio": null },
-            { "nombre": "Chicharrón de pescado", "precio": null },
-            { "nombre": "Jalea mixta", "precio": null },
-            { "nombre": "Chicharrón mixto", "precio": null },
-            { "nombre": "Milanesa de pescado", "precio": null }
+            { "nombre": "Orgía Marina", "descripcion": "Ceviche mixto + arroz con marisco + chicharrón mixto", "precio": 50.00 },
+            { "nombre": "Ronda Causita", "descripcion": "Ceviche + causa + chicharrón + arroz con mariscos + leche de tigre", "precio": 75.00 },
+            { "nombre": "Ronda Clásica", "descripcion": "Chaufa de pescado + arroz con marisco + ceviche + chicharrón pota + leche de tigre", "precio": 75.00 }
           ]
         }
       ]
     },
     {
-      "categoria": "Porciones Extra",
+      "categoria": "Platos Criollos Clásicos",
       "items": [
-        { "nombre": "Porción de calabresa", "precio": 8.00 },
-        { "nombre": "Porción de cecina", "precio": 15.00 },
-        { "nombre": "Porción de yuca", "precio": 5.00 },
-        { "nombre": "Porción de tacacho", "precio": 8.00 },
-        { "nombre": "Porción de arroz", "precio": 5.00 },
-        { "nombre": "Porción de chaufa", "precio": 10.00 }
+        { "nombre": "Lomo saltado", "precio": 35.00 },
+        { "nombre": "Pechuga a la plancha", "precio": 30.00 },
+        { "nombre": "Bistec a lo pobre", "precio": 40.00 },
+        { "nombre": "Milanesa de pollo", "precio": 35.00 },
+        { "nombre": "Saltado de pollo", "precio": 25.00 },
+        { "nombre": "Causa limeña", "precio": 25.00 }
       ]
     }
   ]
