@@ -51,7 +51,7 @@ const Navigation: React.FC<NavigationProps> = ({ categories }) => {
   }, [activeCategory]);
 
   return (
-    <div className="sticky top-0 z-50 bg-brand-brown shadow-lg border-b border-brand-orange/30">
+    <div className="sticky top-0 z-50 bg-selva-dark shadow-lg border-b border-selva-accent/30">
       <div
         ref={navRef}
         className="flex overflow-x-auto no-scrollbar py-3 px-4 gap-4"
@@ -63,8 +63,8 @@ const Navigation: React.FC<NavigationProps> = ({ categories }) => {
             ref={el => buttonRefs.current[index] = el}
             className={`flex-shrink-0 px-4 py-1.5 rounded-full font-title tracking-wider text-sm uppercase whitespace-nowrap transition-all duration-300
                 ${activeCategory === index
-                ? 'bg-brand-orange text-brand-brown font-bold shadow-md transform scale-105'
-                : 'bg-brand-brown border border-brand-orange/50 text-brand-cream hover:border-brand-orange'
+                ? 'bg-selva-accent text-selva-dark font-bold shadow-md transform scale-105'
+                : 'bg-selva-dark border border-selva-accent/50 text-selva-light hover:border-selva-accent'
               }
             `}
             onClick={(e) => {
@@ -87,7 +87,7 @@ const Navigation: React.FC<NavigationProps> = ({ categories }) => {
         ))}
       </div>
       {/* Decorative bottom line with gradient */}
-      <div className="h-1 w-full bg-gradient-to-r from-brand-orange via-yellow-500 to-brand-orange"></div>
+      <div className="h-1 w-full bg-gradient-to-r from-selva-accent via-yellow-500 to-selva-accent"></div>
     </div>
   );
 };

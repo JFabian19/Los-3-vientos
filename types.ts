@@ -20,6 +20,11 @@ export interface MenuCategory {
 export interface RestaurantInfo {
   nombre: string;
   tipo: string;
+  direccion: string;
+  whatsapp: string;
+  facebook: string;
+  instagram: string;
+  tiktok: string;
 }
 
 export interface MenuData {

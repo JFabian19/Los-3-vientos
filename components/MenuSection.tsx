@@ -25,17 +25,17 @@ const MenuSection: React.FC<MenuSectionProps> = ({ category, index }) => {
   return (
     <section id={sectionId} className="scroll-mt-24 mb-10 last:mb-0 relative">
       <div className="flex items-center gap-3 mb-4">
-        <div className="bg-brand-brown p-2 rounded-lg text-brand-cream">
+        <div className="bg-selva-dark p-2 rounded-lg text-selva-light">
           <Icon size={24} strokeWidth={2} />
         </div>
-        <h2 className="text-3xl font-title text-brand-brown uppercase tracking-wide">
+        <h2 className="text-3xl font-title text-selva-dark uppercase tracking-wide">
           {category.categoria}
         </h2>
       </div>
 
       {/* Category Header Image */}
       {category.imagen ? (
-        <div className="w-full aspect-[16/9] mb-4 rounded-2xl overflow-hidden shadow-xl border-2 border-brand-orange/20 transform hover:scale-[1.01] transition-transform duration-500">
+        <div className="w-full aspect-[16/9] mb-4 rounded-2xl overflow-hidden shadow-xl border-2 border-selva-accent/20 transform hover:scale-[1.01] transition-transform duration-500">
           <img 
             src={category.imagen} 
             alt={category.categoria} 
@@ -48,11 +48,11 @@ const MenuSection: React.FC<MenuSectionProps> = ({ category, index }) => {
         </div>
       )}
 
-      <div className="bg-white/80 backdrop-blur-sm rounded-xl shadow-sm p-5 border border-brand-brown/5">
+      <div className="bg-white/80 backdrop-blur-sm rounded-xl shadow-sm p-5 border border-selva-dark/5">
         {category.nota && (
-          <div className="mb-4 bg-brand-orange/10 p-3 rounded-lg border-l-4 border-brand-orange">
-            <p className="text-sm text-brand-brown font-body italic">
-              <span className="font-bold text-brand-orange not-italic">Nota: </span>
+          <div className="mb-4 bg-selva-accent/10 p-3 rounded-lg border-l-4 border-selva-accent">
+            <p className="text-sm text-selva-dark font-body italic">
+              <span className="font-bold text-selva-accent not-italic">Nota: </span>
               {category.nota}
             </p>
           </div>
@@ -72,7 +72,7 @@ const MenuSection: React.FC<MenuSectionProps> = ({ category, index }) => {
           <div className="space-y-6">
             {category.subcategorias.map((sub, i) => (
               <div key={i}>
-                <h3 className="font-script text-2xl text-brand-orange mb-3 border-b border-dashed border-brand-orange/30 pb-1">
+                <h3 className="font-script text-2xl text-selva-accent mb-3 border-b border-dashed border-selva-accent/30 pb-1">
                   {sub.nombre}
                 </h3>
                 <div className="flex flex-col gap-1">

@@ -39,7 +39,7 @@ const Header: React.FC<HeaderProps> = ({ info }) => {
     <header className="relative pt-8 pb-6 px-4 text-center">
       {/* Top Right Delivery Button */}
       <a
-        href="https://wa.me/51926112426"
+        href={`https://wa.me/${info.whatsapp}`}
         target="_blank"
         rel="noopener noreferrer"
         className="absolute top-4 right-4 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-2 px-3 sm:px-4 rounded-full shadow-lg flex items-center gap-2 transform transition-transform active:scale-95 z-20"
@@ -62,26 +62,43 @@ const Header: React.FC<HeaderProps> = ({ info }) => {
 
       {/* Social Media Buttons */}
       <div className="flex justify-center gap-4 mb-6">
-        <a href="#" className="bg-[#1877F2] text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center">
+        <a 
+          href={info.facebook} 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          className="bg-[#1877F2] text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center"
+        >
           <FacebookLogo />
         </a>
-        <a href="#" className="bg-gradient-to-tr from-[#FFDC80] via-[#FD1D1D] to-[#833AB4] text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center">
+        <a 
+          href={info.instagram} 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          className="bg-gradient-to-tr from-[#FFDC80] via-[#FD1D1D] to-[#833AB4] text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center"
+        >
           <InstagramLogo />
         </a>
-        <a href="#" className="bg-black text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center">
+        <a 
+          href={info.tiktok} 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          className="bg-black text-white p-3 rounded-full shadow-md hover:scale-110 transition-transform flex items-center justify-center"
+        >
           <TikTokLogo />
         </a>
       </div>
 
-      {/* Location Button */}
-      <div className="flex justify-center mb-4">
-        <a 
-          href="#" 
-          className="bg-brand-orange hover:bg-orange-600 text-white font-title text-xl tracking-wider py-3 px-8 rounded-xl shadow-xl flex items-center gap-3 transform transition-all hover:scale-105 active:scale-95 border-2 border-white/20"
-        >
-          <MapPin size={24} />
-          <span>Encuéntranos aquí</span>
-        </a>
+      {/* Address / Location Section */}
+      <div className="mt-8 px-6">
+        <div className="bg-selva-light/50 border-2 border-selva-dark/10 rounded-2xl p-5 shadow-sm max-w-sm mx-auto backdrop-blur-sm">
+          <div className="flex items-center justify-center gap-2 mb-2 text-selva-accent">
+            <MapPin size={20} strokeWidth={2.5} />
+            <span className="font-title tracking-widest text-lg">UBICACIÓN</span>
+          </div>
+          <p className="text-selva-dark font-body font-medium text-sm leading-relaxed text-center">
+            {info.direccion}
+          </p>
+        </div>
       </div>
 
     </header>

@@ -3,7 +3,12 @@ import { MenuData } from './types';
 export const MENU_DATA: MenuData = {
   "informacion_negocio": {
     "nombre": "Selva Dorada",
-    "tipo": "Restaurante - Parrilla & Fusión Amazónica"
+    "tipo": "Restaurante - Parrilla & Fusión Amazónica",
+    "direccion": "Av. Independencia (s/n), a una cuadra de la Plaza de Armas (frente al garaje del Hotel Inti Raymi), Urbanización Nuevo Corazón - Huepetuhe",
+    "whatsapp": "51931058705",
+    "facebook": "https://www.facebook.com/selvadoradaa/",
+    "instagram": "https://www.instagram.com/selvadorada0/",
+    "tiktok": "https://www.tiktok.com/@selvadoradaa"
   },
   "menu": [
     {
@@ -27,6 +32,7 @@ export const MENU_DATA: MenuData = {
     },
     {
       "categoria": "Tríos Regionales",
+      "imagen": "/trios_regionales.png",
       "items": [
         { "nombre": "Trío del Monte", "descripcion": "Pollo canga + calabresa + cecina", "precio": 55.00 },
         { "nombre": "Selva Viva", "descripcion": "Juane + cecina + calabresa", "precio": 50.00 },
@@ -49,6 +55,7 @@ export const MENU_DATA: MenuData = {
     },
     {
       "categoria": "Chaufas",
+      "imagen": "/chaufa_regional.png",
       "items": [
         { "nombre": "Chaufa de Pollo", "precio": 25.00 },
         { "nombre": "Chaufa de Cecina", "precio": 35.00 },
@@ -60,6 +67,7 @@ export const MENU_DATA: MenuData = {
     },
     {
       "categoria": "Fritos",
+      "imagen": "/paco_frito.png",
       "items": [
         { "nombre": "Paco frito", "precio": 30.00 },
         { "nombre": "Bagre frito", "precio": 30.00 },
@@ -70,6 +78,7 @@ export const MENU_DATA: MenuData = {
     },
     {
       "categoria": "Patarashcas",
+      "imagen": "/patarashca.png",
       "items": [
         { "nombre": "Patarashca de Paco", "precio": 30.00 },
         { "nombre": "Patarashca de Doncella", "precio": 35.00 },
@@ -78,6 +87,7 @@ export const MENU_DATA: MenuData = {
     },
     {
       "categoria": "Juanes",
+      "imagen": "/juane.png",
       "items": [
         { "nombre": "El Guerrero del Monte", "descripcion": "Juane + brochetas", "precio": 50.00 },
         { "nombre": "Tradición Ancestral (Juane de gallina)", "precio": 25.00 },
@@ -88,6 +98,7 @@ export const MENU_DATA: MenuData = {
     },
     {
       "categoria": "Concentrados Amazónicos",
+      "imagen": "/chilcano_doncella.png",
       "items": [
         { "nombre": "Chilcano de paco", "precio": 25.00 },
         { "nombre": "Chilcano de doncella", "precio": 30.00 },
@@ -138,6 +149,7 @@ export const MENU_DATA: MenuData = {
     },
     {
       "categoria": "Platos Criollos Clásicos",
+      "imagen": "/lomo_saltado.png",
       "items": [
         { "nombre": "Lomo saltado", "precio": 35.00 },
         { "nombre": "Pechuga a la plancha", "precio": 30.00 },
