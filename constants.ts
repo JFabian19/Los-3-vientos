@@ -20,7 +20,8 @@ export const MENU_DATA: MenuData = {
         { "nombre": "Cecina a lo pobre", "precio": 45.00 },
         { "nombre": "Jalea de doncella", "precio": 55.00 },
         { "nombre": "Chicharrón de pollo", "precio": 30.00 },
-        { "nombre": "Calabresa", "precio": 25.00 },
+        { "nombre": "Chicharrón de paco", "precio": 30.00 },
+        { "nombre": "Calabresa con tacacho", "precio": 25.00 },
         { "nombre": "Paco frito con calabresa", "precio": 35.00 },
         { "nombre": "Chicharrón de doncella", "precio": 35.00 },
         { "nombre": "Pollo con calabresa", "precio": 35.00 },
@@ -37,7 +38,8 @@ export const MENU_DATA: MenuData = {
         { "nombre": "Trío del Monte", "descripcion": "Pollo canga + calabresa + cecina", "precio": 55.00 },
         { "nombre": "Selva Viva", "descripcion": "Juane + cecina + calabresa", "precio": 50.00 },
         { "nombre": "Río de Sabores", "descripcion": "Juane + pollo + calabresa", "precio": 55.00 },
-        { "nombre": "Selva Brava", "descripcion": "Chaufa + ceviche + chicharrón", "precio": null }
+        { "nombre": "Selva Brava", "descripcion": "Chaufa cecina + ceviche + chicharrón de doncella", "precio": 60.00 },
+        { "nombre": "Selva en el Mar", "descripcion": "Ceviche de tilapia + chicharrón de doncella", "precio": 55.00 }
       ]
     },
     {
@@ -90,7 +92,7 @@ export const MENU_DATA: MenuData = {
       "imagen": "/juane.png",
       "items": [
         { "nombre": "El Guerrero del Monte", "descripcion": "Juane + brochetas", "precio": 50.00 },
-        { "nombre": "Tradición Ancestral (Juane de gallina)", "precio": 25.00 },
+        { "nombre": "Tradición Ancestral", "descripcion": "Juane de gallina", "precio": 25.00 },
         { "nombre": "Charapa Real", "descripcion": "Juane de gallina + cecina", "precio": 40.00 },
         { "nombre": "Fuego del Bosque", "descripcion": "Juane de gallina + calabresa", "precio": 30.00 },
         { "nombre": "Raíces del Paraíso", "descripcion": "Juane + cecina + calabresa", "precio": null }
@@ -120,9 +122,11 @@ export const MENU_DATA: MenuData = {
           "items": [
             { "nombre": "Ceviche del río Doncella", "precio": 35.00 },
             { "nombre": "Ceviche del mar clásico", "precio": 30.00 },
-            { "nombre": "Ceviche especial", "precio": 35.00 },
+            { "nombre": "Ceviche especial a los tres aceites", "precio": 35.00 },
+            { "nombre": "Ceviche en crema de rocoto", "precio": 35.00 },
             { "nombre": "Ceviche mixto", "precio": 40.00 },
             { "nombre": "Leche de tigre", "precio": 25.00 },
+            { "nombre": "Leche de tigre especial", "precio": 30.00 },
             { "nombre": "Causa acevichada", "precio": 30.00 }
           ]
         },
@@ -133,14 +137,14 @@ export const MENU_DATA: MenuData = {
             { "nombre": "Dúo Carretillero", "descripcion": "Chicharrón de pota + ceviche", "precio": null },
             { "nombre": "Dúo Chinito", "descripcion": "Chaufa de mariscos + ceviche", "precio": null },
             { "nombre": "Trío del Mar", "descripcion": "Ceviche + chicharrón + arroz con mariscos", "precio": 45.00 },
-            { "nombre": "Trío Causita", "descripcion": "Ceviche + chaufa de mariscos + causa + chicharrón pescado", "precio": 50.00 },
+            { "nombre": "Trío Causita", "descripcion": "Chaufa de mariscos + causa + chicharrón pescado", "precio": 50.00 },
             { "nombre": "Trío Lechero", "descripcion": "Ceviche + chicharrón de pescado + leche de tigre", "precio": 45.00 }
           ]
         },
         {
           "nombre": "Rondas y Especiales",
           "items": [
-            { "nombre": "Orgía Marina", "descripcion": "Ceviche mixto + arroz con marisco + chicharrón mixto", "precio": 50.00 },
+            { "nombre": "Orgía Marina", "descripcion": "Ceviche mixto + arroz con marisco + chicharrón mixto", "precio": 60.00 },
             { "nombre": "Ronda Causita", "descripcion": "Ceviche + causa + chicharrón + arroz con mariscos + leche de tigre", "precio": 75.00 },
             { "nombre": "Ronda Clásica", "descripcion": "Chaufa de pescado + arroz con marisco + ceviche + chicharrón pota + leche de tigre", "precio": 75.00 }
           ]
@@ -157,6 +161,57 @@ export const MENU_DATA: MenuData = {
         { "nombre": "Milanesa de pollo", "precio": 35.00 },
         { "nombre": "Saltado de pollo", "precio": 25.00 },
         { "nombre": "Causa limeña", "precio": 25.00 }
+      ]
+    },
+    {
+      "categoria": "Porciones",
+      "items": [
+        { "nombre": "Yuca", "precio": 5.00 },
+        { "nombre": "Arroz", "precio": 5.00 },
+        { "nombre": "Chaufa", "precio": 8.00 },
+        { "nombre": "Calabresa", "precio": 8.00 },
+        { "nombre": "Cecina", "precio": 15.00 },
+        { "nombre": "Maduro frito", "precio": 5.00 },
+        { "nombre": "Papa frita", "precio": 8.00 },
+        { "nombre": "Huevo frito", "precio": 5.00 }
+      ]
+    },
+    {
+      "categoria": "Postres",
+      "items": [
+        { "nombre": "Tres leches", "precio": 8.00 },
+        { "nombre": "Torta de chocolate", "precio": 8.00 },
+        { "nombre": "Torta de vainilla", "precio": 7.00 },
+        { "nombre": "Chifón de naranja", "precio": 7.00 },
+        { "nombre": "Gelatina", "precio": 5.00 }
+      ]
+    },
+    {
+      "categoria": "Bebidas",
+      "subcategorias": [
+        {
+          "nombre": "Refrescos de Fruta",
+          "items": [
+            { "nombre": "Vaso", "precio": 5.00 },
+            { "nombre": "1 litro", "precio": 15.00 },
+            { "nombre": "2 litros", "precio": 25.00 }
+          ]
+        },
+        {
+          "nombre": "Gasificadas",
+          "items": [
+            { "nombre": "Personal", "precio": 5.00 },
+            { "nombre": "1 litro", "precio": 10.00 },
+            { "nombre": "2 litros", "precio": 15.00 }
+          ]
+        },
+        {
+          "nombre": "Cervezas",
+          "items": [
+            { "nombre": "Pilsen", "precio": 12.00 },
+            { "nombre": "Corona", "precio": 10.00 }
+          ]
+        }
       ]
     }
   ]
