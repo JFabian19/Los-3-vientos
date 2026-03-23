@@ -4,9 +4,9 @@ import { Heart } from 'lucide-react';
 const Footer: React.FC = () => {
   return (
     <footer className="bg-selva-deep text-selva-light py-8 px-6 mt-12 text-center">
-        <div className="mb-4">
+        <div className="mb-6 flex flex-col items-center gap-4">
             <h3 className="font-title text-2xl tracking-wide mb-2">¡Gracias por su visita!</h3>
-            <p className="font-body text-sm opacity-80 max-w-xs mx-auto">
+            <p className="font-body text-sm opacity-80 max-w-xs mx-auto mb-4">
                 Disfruta de la verdadera sazón amazónica y el mejor sabor a la parrilla.
             </p>
         </div>

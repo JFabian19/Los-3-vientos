@@ -39,7 +39,8 @@ export const MENU_DATA: MenuData = {
         { "nombre": "Selva Viva", "descripcion": "Juane + cecina + calabresa", "precio": 50.00 },
         { "nombre": "Río de Sabores", "descripcion": "Juane + pollo + calabresa", "precio": 55.00 },
         { "nombre": "Selva Brava", "descripcion": "Chaufa cecina + ceviche + chicharrón de doncella", "precio": 60.00 },
-        { "nombre": "Selva en el Mar", "descripcion": "Ceviche de tilapia + chicharrón de doncella", "precio": 55.00 }
+        { "nombre": "Selva en el Mar", "descripcion": "Ceviche de tilapia + chicharrón de doncella", "precio": 55.00 },
+        { "nombre": "Selva Dorada", "descripcion": "Chaufa regional + pollo canga", "precio": 55.00 }
       ]
     },
     {
@@ -109,7 +110,8 @@ export const MENU_DATA: MenuData = {
         { "nombre": "Sudado de doncella", "precio": 35.00 },
         { "nombre": "Sudado de bagre", "precio": 30.00 },
         { "nombre": "Sudado del mar (filete)", "precio": 30.00 },
-        { "nombre": "Buchetón de doncella", "precio": 40.00 },
+        { "nombre": "Buheten de doncella", "precio": 40.00 },
+        { "nombre": "Chupe de camarón", "precio": 45.00 },
         { "nombre": "Inchicapi de gallina", "precio": 40.00 }
       ]
     },
@@ -160,7 +162,8 @@ export const MENU_DATA: MenuData = {
         { "nombre": "Bistec a lo pobre", "precio": 40.00 },
         { "nombre": "Milanesa de pollo", "precio": 35.00 },
         { "nombre": "Saltado de pollo", "precio": 25.00 },
-        { "nombre": "Causa limeña", "precio": 25.00 }
+        { "nombre": "Causa limeña", "precio": 25.00 },
+        { "nombre": "Lomo de cecina", "precio": 30.00 }
       ]
     },
     {

@@ -1,11 +1,18 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { MENU_DATA } from './constants';
 import Header from './components/Header';
 import Navigation from './components/Navigation';
 import MenuSection from './components/MenuSection';
 import Footer from './components/Footer';
+import PrintableView from './components/PrintableView';
 
 const App: React.FC = () => {
+  const [showPrint, setShowPrint] = useState(false);
+
+  if (showPrint) {
+    return <PrintableView onBack={() => setShowPrint(false)} />;
+  }
+
   return (
     <div className="h-[100dvh] flex flex-col w-full max-w-lg mx-auto bg-transparent shadow-2xl overflow-y-auto overflow-x-hidden relative scroll-smooth">
       {/* Texture Overlay handled in global CSS, but here is the content container */}
